@@ -1,0 +1,79 @@
+[
+  {
+    "id": "netgear-ingram-distributor",
+    "title": "NETGEAR / Ingram Micro Distributor Agreement",
+    "type": "contract",
+    "source": "https://zenodo.org/records/4595826",
+    "original_name": "NETGEAR,INC_04_21_2003-EX-10.16-DISTRIBUTOR AGREEMENT.pdf",
+    "licence": "CC BY 4.0, The Atticus Project (CUAD v1)"
+  },
+  {
+    "id": "papa-johns-abg-shaq-endorsement",
+    "title": "Papa John's / ABG-Shaq Endorsement Agreement",
+    "type": "contract",
+    "source": "https://zenodo.org/records/4595826",
+    "original_name": "PapaJohnsInternationalInc_20190617_8-K_EX-10.1_11707365_EX-10.1_Endorsement Agreement.pdf",
+    "licence": "CC BY 4.0, The Atticus Project (CUAD v1)"
+  },
+  {
+    "id": "johns-hopkins-virtuoso-license",
+    "title": "Johns Hopkins University / Virtuoso Surgical License Agreement",
+    "type": "contract",
+    "source": "https://zenodo.org/records/4595826",
+    "original_name": "VirtuosoSurgicalInc_20191227_1-A_EX1A-6 MAT CTRCT_11933379_EX1A-6 MAT CTRCT_License Agreement.pdf",
+    "licence": "CC BY 4.0, The Atticus Project (CUAD v1)"
+  },
+  {
+    "id": "invasix-flextronics-manufacturing",
+    "title": "Invasix / Flextronics Manufacturing Agreement",
+    "type": "contract",
+    "source": "https://zenodo.org/records/4595826",
+    "original_name": "InmodeLtd_20190729_F-1A_EX-10.9_11743243_EX-10.9_Manufacturing Agreement.pdf",
+    "licence": "CC BY 4.0, The Atticus Project (CUAD v1)"
+  },
+  {
+    "id": "calm-xpresspa-marketing",
+    "title": "Calm.com / XpresSpa Marketing Agreement",
+    "type": "contract",
+    "source": "https://zenodo.org/records/4595826",
+    "original_name": "XpresspaGroupInc_20190401_10-K_EX-10.28_11599457_EX-10.28_Marketing Agreement.pdf",
+    "licence": "CC BY 4.0, The Atticus Project (CUAD v1)"
+  },
+  {
+    "id": "ibm-bluefly-hosting",
+    "title": "IBM / Bluefly e-business Hosting Agreement",
+    "type": "contract",
+    "source": "https://zenodo.org/records/4595826",
+    "original_name": "BLUEFLYINC_03_27_2002-EX-10.27-e-business Hosting Agreement.PDF",
+    "licence": "CC BY 4.0, The Atticus Project (CUAD v1)"
+  },
+  {
+    "id": "aura-zanotti-alliance",
+    "title": "Aura Systems / Zanotti East Strategic Alliance Agreement",
+    "type": "contract",
+    "source": "https://zenodo.org/records/4595826",
+    "original_name": "AURASYSTEMSINC_06_16_2010-EX-10.25-STRATEGIC ALLIANCE AGREEMENT.PDF",
+    "licence": "CC BY 4.0, The Atticus Project (CUAD v1)"
+  },
+  {
+    "id": "great-lakes-v-raiders-retreat",
+    "title": "Great Lakes Insurance SE v. Raiders Retreat Realty Co., LLC (2024)",
+    "type": "opinion",
+    "source": "https://www.supremecourt.gov/opinions/23pdf/22-500_7k47.pdf",
+    "licence": "US government work, public domain"
+  },
+  {
+    "id": "mission-product-v-tempnology",
+    "title": "Mission Product Holdings, Inc. v. Tempnology, LLC (2019)",
+    "type": "opinion",
+    "source": "https://www.supremecourt.gov/opinions/18pdf/17-1657_4f15.pdf",
+    "licence": "US government work, public domain"
+  },
+  {
+    "id": "morgan-v-sundance",
+    "title": "Morgan v. Sundance, Inc. (2022)",
+    "type": "opinion",
+    "source": "https://www.supremecourt.gov/opinions/21pdf/21-328_m6ho.pdf",
+    "licence": "US government work, public domain"
+  }
+]

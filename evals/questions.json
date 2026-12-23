@@ -1,0 +1,284 @@
+[
+  {
+    "question": "Which state's law governs the NETGEAR distributor agreement?",
+    "doc_id": "netgear-ingram-distributor",
+    "reference": "California law, except its conflict of law rules.",
+    "evidence": [
+      "is governed by the laws of the State of California"
+    ]
+  },
+  {
+    "question": "How much notice does either side need to give to walk away from the Ingram Micro and NETGEAR deal without a reason?",
+    "doc_id": "netgear-ingram-distributor",
+    "reference": "Ninety days written notice.",
+    "evidence": [
+      "at any time without cause by either party upon ninety (90) days written notice"
+    ]
+  },
+  {
+    "question": "How often may NETGEAR ask for information about Ingram Micro's business to check it is complying?",
+    "doc_id": "netgear-ingram-distributor",
+    "reference": "Not more than twice per year.",
+    "evidence": [
+      "not more than twice per year"
+    ]
+  },
+  {
+    "question": "Can Ingram Micro transfer its NETGEAR distributor agreement to another company?",
+    "doc_id": "netgear-ingram-distributor",
+    "reference": "Only with NETGEAR's prior written permission, which may not be unreasonably withheld or delayed. An attempt without permission is voidable.",
+    "evidence": [
+      "may not be assigned by either party without prior written permission"
+    ]
+  },
+  {
+    "question": "When does the initial term of the Papa John's endorsement agreement end?",
+    "doc_id": "papa-johns-abg-shaq-endorsement",
+    "reference": "March 15, 2022.",
+    "evidence": [
+      "through March 15, 2022"
+    ]
+  },
+  {
+    "question": "How many service days does Shaquille O'Neal owe Papa John's?",
+    "doc_id": "papa-johns-abg-shaq-endorsement",
+    "reference": "At least eight service days.",
+    "evidence": [
+      "eight (8) “Service Days”",
+      "eight (8) \"Service Days\""
+    ]
+  },
+  {
+    "question": "How much insurance does Papa John's have to carry under the ABG endorsement deal?",
+    "doc_id": "papa-johns-abg-shaq-endorsement",
+    "reference": "At least $5,000,000 in the aggregate, or Papa John's standard policy limits, whichever is greater.",
+    "evidence": [
+      "not less than Five Million United States Dollars"
+    ]
+  },
+  {
+    "question": "What is the most ABG could have to pay if it is sued over the pizza endorsement?",
+    "doc_id": "papa-johns-abg-shaq-endorsement",
+    "reference": "ABG's total liability cannot exceed the amounts it actually received under the agreement, excluding reimbursed expenses.",
+    "evidence": [
+      "EXCEED THE AMOUNTS ACTUALLY RECEIVED BY ABG"
+    ]
+  },
+  {
+    "question": "What is the minimum annual royalty Virtuoso Surgical owes Johns Hopkins?",
+    "doc_id": "johns-hopkins-virtuoso-license",
+    "reference": "$3,000 on each anniversary of the effective date.",
+    "evidence": [
+      "Three-thousand dollars",
+      "minimum annual royalties as set forth in Exhibit A"
+    ]
+  },
+  {
+    "question": "What does Johns Hopkins receive if Virtuoso Surgical is sold or goes public?",
+    "doc_id": "johns-hopkins-virtuoso-license",
+    "reference": "A fee of one percent (1%) of the aggregate consideration received by the company or its stockholders on a liquidity event.",
+    "evidence": [
+      "one percent (1%) of the Aggregate Consideration"
+    ]
+  },
+  {
+    "question": "How long must Virtuoso Surgical keep its royalty records?",
+    "doc_id": "johns-hopkins-virtuoso-license",
+    "reference": "Three years following the period of each report.",
+    "evidence": [
+      "for a period of three (3) years following the period of each report"
+    ]
+  },
+  {
+    "question": "How can Virtuoso Surgical end its license from Johns Hopkins early?",
+    "doc_id": "johns-hopkins-virtuoso-license",
+    "reference": "For any reason, by giving JHU sixty days written notice.",
+    "evidence": [
+      "upon giving JHU sixty (60) days written notice"
+    ]
+  },
+  {
+    "question": "Which country's law governs the Invasix and Flextronics manufacturing agreement, and which courts have jurisdiction?",
+    "doc_id": "invasix-flextronics-manufacturing",
+    "reference": "The law of Israel, with the courts of the city of Haifa.",
+    "evidence": [
+      "governed by the law of the State of Israel"
+    ]
+  },
+  {
+    "question": "After the Flextronics agreement ends, how long is the manufacturer barred from making a rival version of the product for itself?",
+    "doc_id": "invasix-flextronics-manufacturing",
+    "reference": "Two years from the date of termination.",
+    "evidence": [
+      "additional period of two (2) years from the date of termination"
+    ]
+  },
+  {
+    "question": "Can Invasix hire someone who just left Flextronics?",
+    "doc_id": "invasix-flextronics-manufacturing",
+    "reference": "No, not for one year from the date the employee stopped working for the other party.",
+    "evidence": [
+      "one (1) year from the date the employee has ceased"
+    ]
+  },
+  {
+    "question": "How much warning must Invasix give before auditing Flextronics' quality procedures?",
+    "doc_id": "invasix-flextronics-manufacturing",
+    "reference": "Three business days advance written notice.",
+    "evidence": [
+      "three (3) business day advance written notice"
+    ]
+  },
+  {
+    "question": "What commission does XpresSpa earn on Calm subscription sales?",
+    "doc_id": "calm-xpresspa-marketing",
+    "reference": "$20.00 for each sale of a Calm digital product subscription that results from its inserts and promotional code, excluding free trials.",
+    "evidence": [
+      "retail commission of $20.00"
+    ]
+  },
+  {
+    "question": "What happens at the end of the initial term of the Calm and XpresSpa agreement if nobody does anything?",
+    "doc_id": "calm-xpresspa-marketing",
+    "reference": "It renews automatically for successive six month terms unless either party gives written notice at least thirty days before the term ends.",
+    "evidence": [
+      "automatically renew for successive terms of six (6) months"
+    ]
+  },
+  {
+    "question": "Can XpresSpa sell another company's meditation app in its stores?",
+    "doc_id": "calm-xpresspa-marketing",
+    "reference": "No. During the term and for six months afterwards it may not sell or promote digital meditation or sleep products other than Calm's.",
+    "evidence": [
+      "promote any digital meditation or digital sleep products"
+    ]
+  },
+  {
+    "question": "How far ahead must Bluefly tell IBM that it does not want a service option attachment to renew?",
+    "doc_id": "ibm-bluefly-hosting",
+    "reference": "At least ninety days before the end of the then-current term, in writing.",
+    "evidence": [
+      "ninety (90) days prior to the end of the then-current",
+      "ninety (90) days prior to the end of the then"
+    ]
+  },
+  {
+    "question": "Which state's law applies to the IBM hosting contract with Bluefly?",
+    "doc_id": "ibm-bluefly-hosting",
+    "reference": "New York law, without regard to its conflict of laws provisions.",
+    "evidence": [
+      "governed by the substantive laws of the State of New York"
+    ]
+  },
+  {
+    "question": "How long is the Aura and Zanotti strategic alliance agreed for at the start?",
+    "doc_id": "aura-zanotti-alliance",
+    "reference": "Five years from the effective date.",
+    "evidence": [
+      "period of five (5) years commencing upon the Effective Date"
+    ]
+  },
+  {
+    "question": "How many products must Zanotti ship to Aura in the first month?",
+    "doc_id": "aura-zanotti-alliance",
+    "reference": "At least twelve products within thirty days of the effective date.",
+    "evidence": [
+      "minimum total of twelve (12)"
+    ]
+  },
+  {
+    "question": "With the optional extension bought by end users, how long is the total warranty on Zanotti products?",
+    "doc_id": "aura-zanotti-alliance",
+    "reference": "Sixty months in total, after adding the optional twenty-four months.",
+    "evidence": [
+      "total warranty period sixty (60) months"
+    ]
+  },
+  {
+    "question": "Are choice-of-law clauses in maritime contracts enforceable?",
+    "doc_id": "great-lakes-v-raiders-retreat",
+    "reference": "Yes. They are presumptively enforceable under federal maritime law, with narrow exceptions.",
+    "evidence": [
+      "in maritime contracts are presumptively enforceable"
+    ]
+  },
+  {
+    "question": "Why did the insurer refuse to pay for the yacht that ran aground in Florida?",
+    "doc_id": "great-lakes-v-raiders-retreat",
+    "reference": "It said Raiders breached the insurance contract by failing to maintain the boat's fire-suppression system, which voided the contract even though the system did not contribute to the accident.",
+    "evidence": [
+      "failing to maintain the boat’s fire-suppression system",
+      "fire-suppression system did not contribute"
+    ]
+  },
+  {
+    "question": "If a bankrupt company rejects a trademark license, can the licensee keep using the trademark?",
+    "doc_id": "mission-product-v-tempnology",
+    "reference": "Yes. Rejection breaches the contract but does not rescind it, so the licensee keeps the rights the license granted.",
+    "evidence": [
+      "A rejection breaches a contract but does not rescind it",
+      "cannot rescind rights that the contract previously granted"
+    ]
+  },
+  {
+    "question": "What brand was Tempnology selling its clothing under?",
+    "doc_id": "mission-product-v-tempnology",
+    "reference": "Coolcore.",
+    "evidence": [
+      "under the brand name “Coolcore,”"
+    ]
+  },
+  {
+    "question": "Does a party have to show it was harmed before the other side loses its right to arbitrate?",
+    "doc_id": "morgan-v-sundance",
+    "reference": "No. Federal courts may not condition a waiver of the right to arbitrate on a showing of prejudice.",
+    "evidence": [
+      "erred in conditioning a waiver of the right to arbitrate on a showing of prejudice",
+      "prejudice is not a condition of finding that a party"
+    ]
+  },
+  {
+    "question": "How long did Sundance litigate before it asked for arbitration?",
+    "doc_id": "morgan-v-sundance",
+    "reference": "Nearly eight months after the lawsuit was filed.",
+    "evidence": [
+      "nearly eight months after"
+    ]
+  },
+  {
+    "question": "What rent does the firm pay for its office lease?",
+    "doc_id": null,
+    "reference": "The documents don't answer this.",
+    "evidence": []
+  },
+  {
+    "question": "What is Netflix's cancellation policy for subscribers?",
+    "doc_id": null,
+    "reference": "The documents don't answer this.",
+    "evidence": []
+  },
+  {
+    "question": "What salary does the chief executive of NETGEAR receive under the distributor agreement?",
+    "doc_id": null,
+    "reference": "The documents don't answer this.",
+    "evidence": []
+  },
+  {
+    "question": "How many days of paid parental leave do Flextronics employees get?",
+    "doc_id": null,
+    "reference": "The documents don't answer this.",
+    "evidence": []
+  },
+  {
+    "question": "What did the Supreme Court decide about abortion in Dobbs?",
+    "doc_id": null,
+    "reference": "The documents don't answer this.",
+    "evidence": []
+  },
+  {
+    "question": "What penalty does Calm owe XpresSpa if its app has a data breach?",
+    "doc_id": null,
+    "reference": "The documents don't answer this.",
+    "evidence": []
+  }
+]

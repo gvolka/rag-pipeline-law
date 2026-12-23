@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Document library</title>
+<link rel="icon" href="data:,">
+<style>
+  :root {
+    color-scheme: light dark;
+    --paper: light-dark(#fbfbf9, #17191c);
+    --sheet: light-dark(#ffffff, #1f2226);
+    --ink: light-dark(#1c2126, #e8e8e4);
+    --quiet: light-dark(#5b646d, #a3abb3);
+    --line: light-dark(#d9dcdc, #363b41);
+    --accent: light-dark(#1d4f73, #8cc0e6);
+    --on-accent: light-dark(#ffffff, #10202c);
+    --marker: light-dark(#fff0a3, #5a4d13);
+    --error: light-dark(#9c2f1f, #f0a090);
+    --serif: Charter, "Iowan Old Style", Cambria, Georgia, serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.5 system-ui, "Segoe UI", sans-serif; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+  header { padding: 32px 0 20px; }
+  h1 { font: 600 1.6rem/1.2 var(--serif); margin: 0 0 4px; }
+  header p { margin: 0; color: var(--quiet); }
+  form { display: grid; grid-template-columns: 1fr minmax(180px, 280px) auto; gap: 8px; }
+  input, select, form button { font: inherit; color: inherit; min-height: 46px; padding: 0 14px; border: 1px solid var(--line); border-radius: 6px; background: var(--sheet); min-width: 0; }
+  form button { background: var(--accent); border-color: var(--accent); color: var(--on-accent); font-weight: 600; cursor: pointer; }
+  form button:disabled { opacity: .6; cursor: default; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .examples { display: flex; flex-wrap: wrap; gap: 4px 20px; margin: 14px 0 0; padding: 0; list-style: none; }
+  .examples button { all: unset; cursor: pointer; color: var(--accent); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; padding: 4px 0; }
+  .examples button:focus-visible { outline: 2px solid var(--accent); }
+  main { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 48px; margin: 36px 0; align-items: start; }
+  main[hidden] { display: none; }
+  h2 { font-size: 1rem; margin: 0 0 12px; }
+  #answer-side { position: sticky; top: 24px; }
+  #asked { color: var(--quiet); margin: 0 0 12px; overflow-wrap: anywhere; }
+  #answer { font: 1.16rem/1.6 var(--serif); white-space: pre-wrap; overflow-wrap: anywhere; }
+  #status { color: var(--quiet); margin-top: 16px; }
+  #status.error { color: var(--error); }
+  .cite { font: 600 .72rem/1 system-ui, sans-serif; min-width: 22px; height: 22px; margin: 0 1px 0 3px; padding: 0 5px; vertical-align: 2px; border: 0; border-radius: 4px; background: var(--marker); color: var(--ink); cursor: pointer; }
+  .passage { background: var(--sheet); border: 1px solid var(--line); border-radius: 6px; padding: 16px 20px; margin-bottom: 12px; scroll-margin: 16px; }
+  .passage h3 { font-size: 1rem; margin: 0; }
+  .where { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 16px; color: var(--quiet); font-size: .9rem; margin-bottom: 8px; }
+  .where a { color: var(--accent); }
+  .text { font: .98rem/1.55 var(--serif); max-height: 7.8em; overflow: hidden; overflow-wrap: anywhere; }
+  .passage:not(.open) .text { mask-image: linear-gradient(#000 70%, transparent); }
+  .open .text { max-height: none; }
+  .text p { margin: 0 0 .6em; scroll-margin-top: 88px; }
+  .text p.cited { background: var(--marker); box-shadow: 0 0 0 4px var(--marker); border-radius: 2px; }
+  .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; margin-top: 10px; font-size: .85rem; color: var(--quiet); }
+  .foot button { all: unset; cursor: pointer; color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+  .foot button[hidden] { display: none; }
+  .foot button:focus-visible { outline: 2px solid var(--accent); }
+  footer { margin-top: 40px; border-top: 1px solid var(--line); color: var(--quiet); font-size: .88rem; padding: 16px 0 32px; }
+  @media (max-width: 800px) {
+    .wrap { padding: 0 16px; }
+    form, main { grid-template-columns: minmax(0, 1fr); }
+    main { gap: 32px; }
+    #answer-side { position: static; }
+  }
+  @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Document library</h1>
+    <p id="count">Ask about the firm's contracts and court opinions.</p>
+  </header>
+
+  <form id="form">
+    <input id="question" aria-label="Question" placeholder="Ask a question" maxlength="2000" required autocomplete="off">
+    <select id="scope" aria-label="Where to search">
+      <option value="">All documents</option>
+      <option value="type:contract">All contracts</option>
+      <option value="type:opinion">All court opinions</option>
+      <optgroup label="One document" id="one"></optgroup>
+    </select>
+    <button id="send">Ask</button>
+  </form>
+  <ul class="examples" id="examples" aria-label="Example questions">
+    <li><button type="button">Which country's law governs the Flextronics agreement?</button></li>
+    <li><button type="button">Can XpresSpa sell another company's meditation app?</button></li>
+    <li><button type="button">Can a licensee keep a trademark after the licensor goes bankrupt?</button></li>
+  </ul>
+
+  <main id="main" hidden>
+    <section id="answer-side" aria-labelledby="answer-title">
+      <h2 id="answer-title">Answer</h2>
+      <p id="asked"></p>
+      <div id="answer"></div>
+      <div id="status" role="status"></div>
+    </section>
+    <section aria-labelledby="passages-title">
+      <h2 id="passages-title">Passages found</h2>
+      <div id="passages"></div>
+    </section>
+  </main>
+
+  <footer>Demo with public documents. Not legal advice. Check every answer against its source.</footer>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+const make = (tag, props = {}, ...children) => {
+  const node = Object.assign(document.createElement(tag), props);
+  node.append(...children);
+  return node;
+};
+const NAMES = { dense: "Meaning", bm25: "Exact words", merged: "Combined" };
+
+fetch("/api/documents").then(r => r.json()).then(docs => {
+  $("one").append(...docs.map(d => make("option", { value: "document:" + d.id, textContent: d.title })));
+  const count = type => docs.filter(d => d.type === type).length;
+  $("count").textContent = `Ask about ${count("contract")} contracts and ${count("opinion")} court opinions.`;
+});
+
+function status(text, isError = false) {
+  $("status").textContent = text;
+  $("status").className = isError ? "error" : "";
+}
+
+function toggle(card, open) {
+  card.classList.toggle("open", open);
+  const button = card.querySelector(".foot button");
+  button.textContent = card.classList.contains("open") ? "Show less" : "Show full passage";
+  button.setAttribute("aria-expanded", card.classList.contains("open"));
+}
+
+function showPassages(passages) {
+  $("passages").replaceChildren(...passages.map((p, i) => {
+    const found = Object.entries(p.ranks).map(([name, rank]) => `${NAMES[name] ?? name} #${rank}`).join(", ");
+    const more = make("button", { type: "button", textContent: "Show full passage" });
+    const card = make("article", { className: "passage", id: "passage-" + i, tabIndex: -1 },
+      make("h3", { textContent: p.title }),
+      make("div", { className: "where" },
+        make("span", { textContent: p.section }),
+        make("a", { href: `/files/${p.doc_id}.pdf#page=${p.page}`, target: "_blank", rel: "noopener", textContent: `Open PDF at page ${p.page}` })),
+      make("div", { className: "text" }, ...p.blocks.map(b => make("p", { textContent: b.text }))),
+      make("div", { className: "foot" },
+        make("span", { textContent: `${found}, then ranked #${i + 1}` }), more));
+    more.setAttribute("aria-expanded", "false");
+    more.onclick = () => toggle(card);
+    return card;
+  }));
+  for (const card of $("passages").children) {
+    const text = card.querySelector(".text");
+    if (text.scrollHeight <= text.clientHeight) { // nothing hidden, so nothing to expand
+      card.classList.add("open");
+      card.querySelector(".foot button").hidden = true;
+    }
+  }
+  if (!passages.length) $("passages").textContent = "Nothing found.";
+}
+
+function addCitation(c) {
+  const card = $("passage-" + c.result);
+  const cited = [...card.querySelectorAll(".text p")].slice(c.start, c.end);
+  cited.forEach(p => p.classList.add("cited"));
+  const button = make("button", { type: "button", className: "cite", textContent: c.number, title: `${c.title}, page ${c.page}` });
+  button.setAttribute("aria-label", `Source ${c.number}: ${c.title}, page ${c.page}`);
+  button.onclick = () => {
+    toggle(card, true);
+    const link = card.querySelector("a");
+    link.href = `/files/${c.doc_id}.pdf#page=${c.page}`;
+    link.textContent = `Open PDF at page ${c.page}`;
+    cited[0].scrollIntoView({ block: "start" });
+    card.focus({ preventScroll: true });
+  };
+  $("answer").append(button);
+}
+
+const handlers = {
+  passages: showPassages,
+  text: text => $("answer").append(text),
+  citation: addCitation,
+  done: d => status(d.truncated ? "The answer was cut off at the length limit." : d.found ? "" : "Try different words, or search all documents."),
+  error: message => status(`Couldn't answer: ${message}.`, true),
+};
+
+async function ask(question) {
+  const [kind, id] = $("scope").value.split(":");
+  $("main").hidden = false;
+  $("asked").textContent = question;
+  $("answer").replaceChildren();
+  $("passages").replaceChildren();
+  status("Searching the documents…");
+  $("send").disabled = true;
+  try {
+    const response = await fetch("/api/ask", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ question, ...(id && { [kind]: id }) }),
+    });
+    if (!response.ok) throw new Error();
+    const reader = response.body.pipeThrough(new TextDecoderStream()).getReader();
+    let rest = "";
+    for (;;) {
+      const { value, done } = await reader.read();
+      if (done) break;
+      const lines = (rest + value).split("\n");
+      rest = lines.pop();
+      for (const line of lines) {
+        const event = JSON.parse(line);
+        if (event.kind === "passages") status("Reading the passages…");
+        handlers[event.kind](event.value);
+      }
+    }
+  } catch {
+    status("The connection was lost. Check that the app is still running, then ask again.", true);
+  } finally {
+    $("send").disabled = false;
+  }
+}
+
+$("form").onsubmit = event => {
+  event.preventDefault();
+  const question = $("question").value.trim();
+  if (question) ask(question);
+};
+$("examples").onclick = event => {
+  if (event.target.tagName !== "BUTTON" || $("send").disabled) return;
+  $("scope").value = "";
+  $("question").value = event.target.textContent;
+  ask(event.target.textContent);
+};
+</script>
+</body>
+</html>
